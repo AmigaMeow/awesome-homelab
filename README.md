@@ -18,6 +18,7 @@ Suggestions are welcome, open an issue or submit a pull request.
 - [17NAS RAID Calculator](https://17nas.com/raid-calculator.php) - Free RAID capacity calculator for RAID 0/1/5/6/10, RAID-Z1/Z2/Z3, and Synology SHR with mixed-drive support, no signup
   
 - [What is a homelab](https://www.homelab.garden/articles/what-is-a-homelab) - Learn about how to build a homelab and what you can do with it
+- [GaugeCalc PoE Budget Calculator](https://gaugecalc.com/tools/poe-budget-calculator) - Free browser-based check of PoE switch power headroom and port limits.
 
 ## Guides
 
